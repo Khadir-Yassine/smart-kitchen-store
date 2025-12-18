@@ -1,0 +1,40 @@
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<nav style="background: #2c3e50; padding: 10px 5%; display: flex; justify-content: space-between; align-items: center; color: white; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.2); font-family: 'Poppins', sans-serif;">
+    
+    <a href="/" style="color: white; text-decoration: none; font-size: 26px; font-weight: 700; display: flex; align-items: center; gap: 10px; transition: 0.3s;">
+        <i class="fas fa-utensils" style="color: #e67e22;"></i>
+        <span style="letter-spacing: 1px;">Smart<span style="color: #e67e22;">Pan</span></span>
+    </a>
+
+    <form action="/" method="GET" style="display: flex; flex: 1; max-width: 500px; margin: 0 30px; position: relative;">
+        <input type="text" name="search" placeholder="Search for smart tools..." 
+               style="width: 100%; padding: 10px 20px; padding-right: 50px; border-radius: 25px; border: 2px solid transparent; outline: none; font-size: 14px; transition: 0.3s; background: rgba(255,255,255,0.1); color: white;"
+               onfocus="this.style.background='white'; this.style.color='#2c3e50'; this.style.borderColor='#e67e22'"
+               onblur="if(this.value=='') { this.style.background='rgba(255,255,255,0.1)'; this.style.color='white'; this.style.borderColor='transparent' }">
+        <button type="submit" style="position: absolute; right: 5px; top: 5px; bottom: 5px; background: #e67e22; border: none; width: 40px; border-radius: 50%; color: white; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-search"></i>
+        </button>
+    </form>
+
+    <div style="display: flex; gap: 25px; align-items: center;">
+        <a href="/?category=cooking" class="nav-link" style="color: #bdc3c7; text-decoration: none; font-weight: 500; font-size: 15px; transition: 0.3s;">Cooking</a>
+        <a href="/?category=drinking" class="nav-link" style="color: #bdc3c7; text-decoration: none; font-weight: 500; font-size: 15px; transition: 0.3s;">Drinking</a>
+        <a href="/?category=accessories" class="nav-link" style="color: #bdc3c7; text-decoration: none; font-weight: 500; font-size: 15px; transition: 0.3s;">Accessories</a>
+        
+        <div style="position: relative; cursor: pointer; margin-left: 10px;">
+            <i class="fas fa-shopping-basket" style="font-size: 20px; color: #e67e22;"></i>
+            <span style="position: absolute; top: -8px; right: -10px; background: white; color: #2c3e50; font-size: 10px; font-weight: bold; padding: 2px 6px; border-radius: 50%;">0</span>
+        </div>
+    </div>
+</nav>
+
+<style>
+    .nav-link:hover {
+        color: #e67e22 !important;
+        transform: translateY(-2px);
+    }
+    /* تحسين شكل شريط البحث عند الكتابة */
+    ::placeholder { color: #ccc; opacity: 1; }
+</style>

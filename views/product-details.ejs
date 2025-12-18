@@ -1,0 +1,72 @@
+<%- include('partials/header') %>
+
+<main style="background: #f9f9f9; padding: 60px 20px; font-family: 'Poppins', sans-serif; min-height: 80vh;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+        
+        <a href="/" style="display: inline-flex; align-items: center; gap: 8px; color: #7f8c8d; text-decoration: none; margin-bottom: 30px; font-weight: 500; transition: 0.3s;" onmouseover="this.style.color='#e67e22'" onmouseout="this.style.color='#7f8c8d'">
+            <i class="fas fa-arrow-left"></i> Back to Products
+        </a>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 50px; background: white; padding: 40px; border-radius: 25px; box-shadow: 0 15px 40px rgba(0,0,0,0.05); align-items: center;">
+            
+            <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                <img src="/<%= product.image %>" alt="<%= product.name %>" style="width: 100%; height: auto; display: block; transition: 0.5s;" onmouseover="this.style.transform='scale(1.05)'">
+                <span style="position: absolute; top: 20px; right: 20px; background: #e67e22; color: white; padding: 8px 15px; border-radius: 50px; font-size: 12px; font-weight: bold; text-transform: uppercase;">
+                    Top Rated
+                </span>
+            </div>
+
+            <div>
+                <span style="color: #e67e22; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 14px;">
+                    <%= product.category %>
+                </span>
+                
+                <h1 style="color: #2c3e50; font-size: 2.5rem; margin: 10px 0; font-weight: 700;">
+                    <%= product.name %>
+                </h1>
+
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+                    <div style="color: #f1c40f;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span style="color: #bdc3c7; font-size: 14px;">(124 Customer Reviews)</span>
+                </div>
+
+                <p style="font-size: 2rem; color: #e67e22; font-weight: 800; margin-bottom: 25px;">
+                    $<%= product.price %>
+                </p>
+
+                <p style="color: #7f8c8d; line-height: 1.8; font-size: 1.1rem; margin-bottom: 30px;">
+                    The <strong><%= product.name %></strong> is designed to elevate your smart kitchen experience. 
+                    Built with high-quality materials and smart technology to ensure efficiency, durability, and a healthy lifestyle for Moroccan homes.
+                </p>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 35px;">
+                    <div style="display: flex; align-items: center; gap: 10px; color: #2c3e50; font-size: 14px;">
+                        <i class="fas fa-check-circle" style="color: #27ae60;"></i> High Efficiency
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px; color: #2c3e50; font-size: 14px;">
+                        <i class="fas fa-check-circle" style="color: #27ae60;"></i> Smart Controls
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px; color: #2c3e50; font-size: 14px;">
+                        <i class="fas fa-check-circle" style="color: #27ae60;"></i> 2 Year Warranty
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px; color: #2c3e50; font-size: 14px;">
+                        <i class="fas fa-check-circle" style="color: #27ae60;"></i> Free Delivery
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 15px;">
+                    <button style="flex: 2; background: #e67e22; color: white; border: none; padding: 18px; border-radius: 15px; font-weight: 600; font-size: 1.1rem; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 10px;" onmouseover="this.style.background='#d35400'; this.style.transform='translateY(-3px)'" onmouseout="this.style.background='#e67e22'; this.style.transform='translateY(0)'">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                    <button style="flex: 1; background: #f4f7f6; color: #2c3e50; border: none; padding: 18px; border-radius: 15px; cursor: pointer; transition: 0.3s;" onmouseover="this.style.background='#e0e0e0'" onmouseout="this.style.background='#f4f7f6'">
+                        <i class="far fa-heart" style="font-size: 1.2rem;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<%- include('partials/footer') %>
